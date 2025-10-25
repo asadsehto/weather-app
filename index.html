@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+<header> 
+       <input type="text" placeholder="enter your city" id="city">
+<button type="submit" onclick="getweather(document.getElementById('city').value)"> get</button>
+
+</header>
+    <section id = "card" class="active" >
+        <h1 id="cityheading"></h1>
+        <h3 id = "tempheading" class = "eror"> </h3>
+        <h3 id ="humidity">Humidity: </h3>
+        <h3 id ="sky"> </h3>
+    </section>
+     <script src="./script.js"></script>
+</body>
+</html>
